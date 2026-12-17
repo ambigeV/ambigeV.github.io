@@ -1,5 +1,5 @@
 ---
-title: '(θl,θu)-Parametric Multi-Task Optimization: Joint Search in Solution and Infinite Task Spaces'
+title: 'θlθu-Parametric Multi-Task Optimization: Joint Search in Solution and Infinite Task Spaces'
 
 # Authors
 # If you created a profile for a user (e.g. the default `admin` user), write the username (folder name) here
