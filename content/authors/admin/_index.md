@@ -18,7 +18,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: AI Engineer | Ph.D. Candidate
+role: AI Engineer | Ph.D.
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -176,4 +176,4 @@ awards:
 
 ## About Me
 
-Tingyang Wei is currently working as an Artificial Intelligence Engineer at TikTok. He is a Ph.D. candidate with the College of Computing and Data Science at Nanyang Technological University (NTU), Singapore, working jointly with A*STAR SIMTech and the Centre for Frontier AI Research (CFAR), under the supervision of Prof. Yew-Soon Ong. His research lies at the intersection of black-box optimization, Bayesian optimization, and generative modeling, with a focus on multiobjective and multitask optimization. His current work explores scalable generative frameworks for black-box optimization, with diverse applications in automated design and AI-driven discovery.
+Tingyang Wei is currently working as an Artificial Intelligence Engineer at TikTok. He received his Ph.D. degree from the College of Computing and Data Science at Nanyang Technological University (NTU), Singapore, where he worked jointly with A*STAR SIMTech and the Centre for Frontier AI Research (CFAR) under the supervision of Prof. Yew-Soon Ong. His research lies at the intersection of black-box optimization, Bayesian optimization, and generative modeling, with a focus on multiobjective and multitask optimization. His current work explores scalable generative frameworks for black-box optimization, with diverse applications in automated design and AI-driven discovery.
